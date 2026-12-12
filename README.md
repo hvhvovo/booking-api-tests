@@ -1,6 +1,6 @@
 # Booking API Tests
 
-[![Offline tests](https://github.com/hvhvovo/-/actions/workflows/tests.yml/badge.svg)](https://github.com/hvhvovo/-/actions/workflows/tests.yml)
+[![Offline tests](https://github.com/hvhvovo/booking-api-tests/actions/workflows/tests.yml/badge.svg)](https://github.com/hvhvovo/booking-api-tests/actions/workflows/tests.yml)
 
 使用 Python、requests 与 pytest，针对 [Restful Booker](https://github.com/mwinteringham/restful-booker) 公开演示 API 开展接口自动化测试。重点是数据隔离、状态验证、鉴权拒绝及失败诊断。被测系统由原作者开发，本仓库提供测试工程。
 
